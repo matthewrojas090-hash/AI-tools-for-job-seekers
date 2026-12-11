@@ -6,6 +6,7 @@ Practical, responsible AI workflows that help job seekers understand opportuniti
 
 | Tool | What it helps with |
 |---|---|
+| [AI Job Alert Query Builder](job-alert-query-builder.md) | Tests alternate titles and task phrases against real listings before saving an alert |
 | [AI Reference Conversation Planner](reference-conversation-planner.md) | Helps job seekers match references to firsthand work, ask permission, and confirm what the recruiter needs |
 | [AI Take-Home Assignment Scope Planner](take-home-assignment-scope-planner.md) | Turns take-home instructions into a time budget, clarification questions, and a submission checklist that respects employer AI rules |
 | [AI Job Search Focus Planner](job-search-focus-planner.md) | Compares opportunities against your priorities and organizes preparation within your available time |
